@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padmaloshan J | Aspiring Software Engineer &amp; Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Canvas (Particles + Rotating 3D Wireframe Sphere) -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-badge">P</span>
+        <span class="brand-name">PADMALOSHAN <span>J</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact" class="nav-cta">Contact Me</a>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme" title="Toggle Dark/Light Mode">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="container hero">
+      <div class="hero-left">
+        <div class="status-pill-top">
+          <span class="dot-pulse"></span>
+          OPEN TO WORK &bull; SOFTWARE ENGINEER ASPIRANT
+        </div>
+
+        <h1>Hi, I am <span class="cyan-grad">PADMALOSHAN J</span></h1>
+        <p class="typing-line">
+          I am an <span id="typedRole" class="typed-cyan"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc">
+          Computer Science &amp; Engineering undergraduate at Takshashila University.
+          Building modern web applications, pitching innovative startup solutions, and
+          solving real-world engineering problems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">&#128640; View Projects</a>
+          <a href="#contact" class="btn btn-outline">&#9993; Contact Me</a>
+          <a href="#education" class="btn btn-ghost">&#128196; View Resume</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/padmaloshan-j-a37860458" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:jpadmaloshan@gmail.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="profile-card">
+          <div class="profile-top-bar">
+            <span class="open-chip"><span class="dot-green"></span> Open to Work</span>
+            <span class="role-chip">SWE</span>
+          </div>
+
+          <span class="float-badge badge-tl" aria-hidden="true">&lt;/&gt;</span>
+          <span class="float-badge badge-ml" aria-hidden="true">+</span>
+          <span class="float-badge badge-mr" aria-hidden="true">JS</span>
+          <span class="float-badge badge-br-stack" aria-hidden="true">AWS</span>
+
+          <div class="avatar-ring">
+            <img src="images/photo.jpeg" alt="Padmaloshan J" />
+          </div>
+
+          <div class="profile-chip">Takshashila Univ &bull; B.Tech CSE</div>
+        </div>
+
+        <div class="code-window">
+          <div class="code-bar">
+            <div class="mac-dots">
+              <span class="r"></span><span class="y"></span><span class="g"></span>
+            </div>
+            <span class="code-filename">candidate.info</span>
+            <button id="copyCodeBtn" class="copy-mini">Copy</button>
+          </div>
+          <pre><code id="candidateCode"><span class="kw">const</span> <span class="var">engineer</span> = {
+  <span class="prop">name</span>: <span class="str">"Padmaloshan J"</span>,
+  <span class="prop">degree</span>: <span class="str">"B.Tech CSE"</span>,
+  <span class="prop">university</span>: <span class="str">"Takshashila University"</span>,
+  <span class="prop">focus</span>: [<span class="str">"Full Stack Web"</span>, <span class="str">"Startup Innovation"</span>],
+  <span class="prop">status</span>: <span class="str">"Available"</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">MY STORY</span>
+        <h2>About Me</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <h3>Who is Padmaloshan J?</h3>
+          <p>
+            I am a dedicated Computer Science and Engineering undergraduate at
+            <strong>Takshashila University</strong> with a strong analytical foundation in
+            Computer Science and Mathematics from Chanakya Matric Higher Secondary School,
+            Tindivanam.
+          </p>
+          <p>
+            Beyond standard coursework, I actively compete in national technical symposiums,
+            paper presentations, and startup pitch competitions—turning concepts like
+            <strong>Nano Builds</strong> into award-winning solutions.
+          </p>
+          <p class="location-line">&#128205; Tindivanam / Villupuram, Tamil Nadu, India</p>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-icon">&#127891;</div>
+            <div class="kpi-num">453/600</div>
+            <div class="kpi-lbl">HSC Score (75.5%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-icon">&#128187;</div>
+            <div class="kpi-num">89/100</div>
+            <div class="kpi-lbl">CS Score (HSC)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-icon">&#127942;</div>
+            <div class="kpi-num">2</div>
+            <div class="kpi-lbl">Competition Wins</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-icon">&#128220;</div>
+            <div class="kpi-num">4</div>
+            <div class="kpi-lbl">Verified Certificates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">EXPERTISE</span>
+        <h2>Technical Skills</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>&lt;/&gt; Programming Languages</h3>
+          <div class="skill-row"><span>Python</span><span>88%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="88%"></div></div>
+          <div class="skill-row"><span>C</span><span>85%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="85%"></div></div>
+          <div class="skill-row"><span>C++</span><span>82%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="82%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <h3>&#127912; Frontend Web</h3>
+          <div class="skill-row"><span>HTML5 &amp; CSS3</span><span>92%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="92%"></div></div>
+          <div class="skill-row"><span>JavaScript (ES6+)</span><span>85%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="85%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <h3>&#128452; Database &amp; Tools</h3>
+          <div class="skill-row"><span>MySQL</span><span>78%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="78%"></div></div>
+          <div class="skill-row"><span>Git &amp; GitHub</span><span>84%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="84%"></div></div>
+          <div class="skill-row"><span>VS Code</span><span>95%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="95%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <h3>&#9889; Core Strengths</h3>
+          <div class="skill-row"><span>Data Structures &amp; Algorithms</span><span>80%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="80%"></div></div>
+          <div class="skill-row"><span>Object-Oriented Programming</span><span>84%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="84%"></div></div>
+          <div class="skill-row"><span>Startup Pitching</span><span>92%</span></div>
+          <div class="progress"><div class="bar-fill" data-w="92%"></div></div>
+        </div>
+      </div>
+
+      <h3 class="sub-head">Currently Focusing On</h3>
+      <div class="focus-grid">
+        <div class="focus-card"><span>&#128187;</span><h4>Full Stack Web</h4><p>Building responsive web apps with clean frontend &amp; backend architecture.</p></div>
+        <div class="focus-card"><span>&#129513;</span><h4>DSA &amp; OOP</h4><p>Strengthening algorithmic problem solving in C, C++, and Python.</p></div>
+        <div class="focus-card"><span>&#128640;</span><h4>Startup Innovation</h4><p>Validating real-world ideas through IIC pitches and prototypes.</p></div>
+        <div class="focus-card"><span>&#128218;</span><h4>Technical Papers</h4><p>Presenting engineering research at national technical symposiums.</p></div>
+      </div>
+    </section>
+
+    <!-- Education Timeline + 3D Academic Matrix -->
+    <section id="education" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">ACADEMIC PATH</span>
+        <h2>Education</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="split-3d">
+        <div class="timeline">
+          <div class="tl-item" data-mode="BTECH_CSE" data-verts="24">
+            <span class="tl-dot"></span>
+            <div class="tl-card">
+              <span class="tl-date">2024 – 2028 (Pursuing)</span>
+              <h3>B.Tech in Computer Science and Engineering</h3>
+              <p class="tl-inst">Takshashila University, Ongur, Tindivanam</p>
+              <p>
+                Focusing on software engineering, algorithms, full-stack web development, and
+                entrepreneurial innovation under the Institution's Innovation Council (IIC).
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-item" data-mode="HSC_STEM" data-verts="16">
+            <span class="tl-dot"></span>
+            <div class="tl-card">
+              <span class="tl-date">Completed 2024</span>
+              <h3>Higher Secondary Certificate (Class XII)</h3>
+              <p class="tl-inst">Chanakya Matric Higher Secondary School, Pondy Road, Tindivanam (Villupuram District)</p>
+              <p>Stream: General Education – Physics, Chemistry, Computer Science, Mathematics</p>
+              <p class="tl-marks">Marks: 453 / 600 (CS: 89/100, Chemistry: 85/100, Tamil: 75/100)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="matrix-card sticky-box">
+          <div class="matrix-top">
+            <span>ACADEMIC MATRIX</span>
+            <span id="eduMode">CORE_CSE</span>
+          </div>
+          <canvas id="eduCanvas" width="320" height="230"></canvas>
+          <div class="matrix-foot">
+            <span id="eduVerts">VERTICES: 24</span>
+            <span>FPS: 60</span>
+          </div>
+          <p class="matrix-hint">Hover over any timeline item to shift the 3D academic lattice geometry.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects + Filter Tabs + 3D Telemetry -->
+    <section id="projects" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">PORTFOLIO SHOWCASE</span>
+        <h2>Featured Projects</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web &amp; Full Stack</button>
+        <button class="filter-btn" data-filter="startup">Startup &amp; Strategy</button>
+      </div>
+
+      <div class="split-3d reverse-on-desktop">
+        <div class="matrix-card sticky-box">
+          <div class="matrix-top">
+            <span>PROJECT SYSTEM TELEMETRY</span>
+            <span id="projMode">MESH_ACTIVE</span>
+          </div>
+          <canvas id="projCanvas" width="320" height="230"></canvas>
+          <div class="matrix-foot">
+            <span id="projVerts">VERTICES: 32</span>
+            <span>FPS: 60</span>
+          </div>
+          <p class="matrix-hint">Hover over any project card to shift the 3D mesh representation.</p>
+        </div>
+
+        <div class="proj-list">
+          <article class="proj-card" data-cat="web" data-mode="NANO_BUILDS" data-verts="32">
+            <div class="proj-head-row">
+              <span class="tag-cyan">Web &amp; Full Stack</span>
+              <span class="status-green">Award-Winning Paper</span>
+            </div>
+            <h3>Nano Builds</h3>
+            <p>
+              A digital construction and engineering service platform connecting home builders and
+              civil engineers with client project requirements. Presented at the POWERHOWZ'26
+              National Level Technical Symposium.
+            </p>
+            <ul>
+              <li>Builder &amp; Engineer Service Directory</li>
+              <li>Responsive Client Requirement Matching</li>
+              <li>Streamlined Project Estimation Flow</li>
+            </ul>
+            <div class="proj-btns">
+              <a href="#contact" class="btn btn-primary btn-sm">View Details</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Repository</a>
+            </div>
+          </article>
+
+          <article class="proj-card" data-cat="startup" data-mode="M2M_VENTURE" data-verts="20">
+            <div class="proj-head-row">
+              <span class="tag-cyan">Startup &amp; Product Strategy</span>
+              <span class="status-gold">1st Place Winner</span>
+            </div>
+            <h3>Mind-to-Market Innovative Venture (M2M'26)</h3>
+            <p>
+              Awarded Best Innovative Business Idea at M2M'26 – Mind to Market 2.0 (Takshashila
+              University). Engineered a scalable digital business concept addressing real-world
+              market needs.
+            </p>
+            <ul>
+              <li>End-to-End Go-To-Market Architecture</li>
+              <li>Interactive Customer Workflow Prototype</li>
+              <li>Validated Pitch &amp; Revenue Model</li>
+            </ul>
+            <div class="proj-btns">
+              <a href="#contact" class="btn btn-primary btn-sm">View Details</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Pitch Deck</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Grid + Upload Modal -->
+    <section id="certifications" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">CREDENTIALS</span>
+        <h2>Certifications</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="upload-bar">
+        <button id="openUploadBtn" class="btn btn-primary">+ Upload Certificate</button>
+      </div>
+
+      <!-- Dynamic Uploaded Certificates -->
+      <div id="uploadedCertsGrid" class="cert-grid"></div>
+
+      <!-- Verified Default Certificates -->
+      <div class="cert-grid" style="margin-top: 18px;">
+        <div class="cert-card">
+          <img src="images/certificate(2).jpeg" alt="M2M'26 Certificate of Excellence" class="cert-preview" />
+          <h3>Winner – Certificate of Excellence (M2M'26)</h3>
+          <p class="cert-issuer">School of Management Studies &amp; IIC, Takshashila University</p>
+          <span class="cert-date">10th August 2026</span>
+          <a href="images/certificate(2).jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Certificate</a>
+        </div>
+
+        <div class="cert-card">
+          <img src="images/certificate(1).jpeg" alt="POWERHOWZ'26 Paper Wars Certificate" class="cert-preview" />
+          <h3>Prize Winner – Paper Wars (Nano Builds)</h3>
+          <p class="cert-issuer">EEE Dept., Adhiparasakthi Engineering College</p>
+          <span class="cert-date">21st April 2026</span>
+          <a href="images/certificate(1).jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Certificate</a>
+        </div>
+
+        <div class="cert-card">
+          <img src="images/certificate(3).jpeg" alt="Startup Pitch Certificate" class="cert-preview" />
+          <h3>Certificate of Participation – Startup Pitch</h3>
+          <p class="cert-issuer">School of Computational Engineering &amp; IIC</p>
+          <span class="cert-date">26th March 2026</span>
+          <a href="images/certificate(3).jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Certificate</a>
+        </div>
+
+        <div class="cert-card">
+          <img src="images/certificate(4).jpeg" alt="XE Conclave Certificate" class="cert-preview" />
+          <h3>Certificate of Participation – XE Conclave</h3>
+          <p class="cert-issuer">Takshashila University &amp; Xebia Academy</p>
+          <span class="cert-date">Verified</span>
+          <a href="images/certificate(4).jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Certificate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Leadership -->
+    <section id="achievements" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">HIGHLIGHTS</span>
+        <h2>Achievements &amp; Leadership</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="ach-grid">
+        <div class="ach-card">
+          <div class="ach-icon">&#127942;</div>
+          <h3>1st Place – M2M'26</h3>
+          <p class="ach-sub">TAKSHASHILA UNIVERSITY</p>
+          <p>Awarded Best Innovative Business Idea at Mind to Market 2.0 (B.Tech CSE – Winner).</p>
+        </div>
+        <div class="ach-card">
+          <div class="ach-icon">&#129351;</div>
+          <h3>Winner – Paper Wars</h3>
+          <p class="ach-sub">POWERHOWZ'26</p>
+          <p>Secured placement at the National Level Technical Symposium for presenting Nano Builds.</p>
+        </div>
+        <div class="ach-card">
+          <div class="ach-icon">&#128640;</div>
+          <h3>Startup Pitch Competitor</h3>
+          <p class="ach-sub">IIC EVENT</p>
+          <p>Pitched scalable digital venture prototypes to faculty and innovation mentors.</p>
+        </div>
+        <div class="ach-card">
+          <div class="ach-icon">&#129309;</div>
+          <h3>XE Conclave Delegate</h3>
+          <p class="ach-sub">XEBIA ACADEMY</p>
+          <p>Active participant in the industry-academia conclave at Takshashila University.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container section">
+      <div class="sec-head">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>Let's Connect</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-lead">
+            I am currently looking for Software Development Internships and collaborative
+            projects. If you have an opportunity or want to connect, feel free to reach out!
+          </p>
+          <div class="info-tile">
+            <span class="info-lbl">EMAIL ME</span>
+            <a href="mailto:jpadmaloshan@gmail.com">jpadmaloshan@gmail.com</a>
+          </div>
+          <div class="info-tile">
+            <span class="info-lbl">CALL ME</span>
+            <a href="tel:+910000000000">+91 80157 06938</a>
+          </div>
+          <div class="info-tile">
+            <span class="info-lbl">LOCATION</span>
+            <span>Tindivanam / Villupuram, Tamil Nadu, India</span>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <div>
+              <label for="name">FULL NAME</label>
+              <input id="name" type="text" placeholder="Your Name" required />
+            </div>
+            <div>
+              <label for="email">EMAIL ADDRESS</label>
+              <input id="email" type="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <label for="subject">SUBJECT</label>
+          <input id="subject" type="text" placeholder="Internship Opportunity / Inquiry" required />
+          <label for="message">MESSAGE</label>
+          <textarea id="message" rows="4" placeholder="Write your message details here..." required></textarea>
+          <button type="submit" class="btn btn-primary full-btn">Send Message &#10148;</button>
+          <p id="formStatus" class="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Designed &amp; Built for <strong>Padmaloshan J</strong> &bull; &copy; <span id="year"></span></p>
+      <div class="foot-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/padmaloshan-j-a37860458" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:jpadmaloshan@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Upload Modal -->
+  <div id="uploadModal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Upload Certificate</h3>
+        <button id="closeUploadBtn" class="close-btn">&times;</button>
+      </div>
+      <form id="certUploadForm">
+        <label for="certTitle">CERTIFICATE TITLE</label>
+        <input id="certTitle" type="text" placeholder="e.g., Winner – M2M'26" required />
+        <label for="certIssuer">ISSUER</label>
+        <input id="certIssuer" type="text" placeholder="e.g., Takshashila University" required />
+        <label for="certDate">DATE</label>
+        <input id="certDate" type="text" placeholder="e.g., 10th August 2026" required />
+        <label for="certFile">FILE (PNG, JPG, PDF)</label>
+        <input id="certFile" type="file" accept=".png,.jpg,.jpeg,.webp,.pdf" required />
+        <button type="submit" class="btn btn-primary full-btn" style="margin-top: 16px;">Save Certificate</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
